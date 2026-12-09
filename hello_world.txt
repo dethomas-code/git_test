@@ -17,8 +17,4 @@ Almost every language has its own version:
 - Greek: γεια σου (yia sou)
 - Japanese: こんにちは (konnichiwa)
 
-A simple hello can brighten someone's day, break the ice with a
-stranger, or start a lifelong friendship. It costs nothing, takes a
-second, and almost always gets a smile in return.
-
 So, hello to you too!
